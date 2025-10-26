@@ -1,0 +1,15 @@
+easyocr
+pdf2image
+numpy
+pdf2image
+matplotlib
+python-dotenv
+PyPDF2
+flask
+opencv-python
+tiktoken
+langchain==0.3.7 
+langchain-core==0.3.21 
+langchain-openai==0.2.10 
+langchain-community==0.3.7 
+langchain-huggingface==0.1.2
