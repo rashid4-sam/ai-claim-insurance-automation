@@ -13,7 +13,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 from langchain_huggingface import HuggingFaceEmbeddings
 
 # -------------------- CONFIG --------------------
-api_key = os.environ.get("OPENROUTER_API_KEY", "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")
+api_key = os.environ.get("OPENROUTER_API_KEY", "apikey")
 if not api_key:
     print("OpenRouter API key not set. Please set the environment variable.")
     exit()
